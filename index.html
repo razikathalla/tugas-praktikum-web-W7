@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Mini - Tugas Praktikum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Portofolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#proyek">Hobi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="tentang" class="card">
+            <h2>Tentang Saya 🧑‍💻</h2>
+            <article>
+                <p>Saya adalah seorang mahasiswa semester 5 di Telkom University, tertarik dalam mempelajari pengembangan web dan dunia bisnis.</p>
+            </article>
+        </section>
+
+        <section id="proyek">
+            <h2>Hobi Saya 🚀</h2>
+            <div class="proyek-list">
+                <div class="proyek-item">Membaca buku Tentang Bisnis</div>
+                <div class="proyek-item">Berenang</div>
+                <div class="proyek-item">Belajar hal baru</div>
+            </div>
+        </section>
+
+        <section id="kontak" class="card">
+            <h2>Hubungi Saya</h2>
+            <form id="contactForm">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required>
+
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan" rows="4" required></textarea>
+
+                <button type="button" id="submitBtn">Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tugas Praktikum Pemrograman Web. Dibuat dengan semangat!</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
